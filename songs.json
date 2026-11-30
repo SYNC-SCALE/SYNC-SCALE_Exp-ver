@@ -223,9 +223,24 @@
       "audio": "Chronomia.ogg",
       "jacket": "Chronomia.png",
       "diffs": {
-        "Easy":   { "level": 4, "chart": "Chronomia_e.json" },
+        "Easy":   { "level": 2, "chart": "Chronomia_e.json" },
         "Hard":   { "level": 7, "chart": "Chronomia_h.json" },
         "Master": { "level": 11, "chart": "Chronomia_m.json", "unlock": { "cost": 300 } }
+      }
+    },
+    {
+      "id": "song2007",
+      "title": "Renatus",
+      "artist": "Soleily",
+      "charter": "InfernoSK",
+      "source": "free",
+      "audio": "Renatus.mp3",
+      "jacket": "Renatus_jacket.png",
+      "diffs": {
+        "Easy":   { "level": 2, "chart": "Renatus_e.json" },
+        "Hard":   { "level": 5, "chart": "Renatus_h.json" },
+        "Master": { "level": 12, "chart": "Renatus_m.json", "unlock": { "cost": 300 } },
+        "Arcana": { "level": 15, "chart": "Renatus_a.json", "charter": "Re:REVIVISCENTIA" }
       }
     },
     {
