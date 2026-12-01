@@ -45,6 +45,20 @@
       }
     },
     {
+      "id": "song0005",
+      "title": "Dimension-Böse-",
+      "artist": "にびりぅ×ナイト",
+      "charter": "Nibiryu",
+      "source": "shop",
+      "audio": "Dimension-Böse-.ogg",
+      "jacket": "Dimension-Böse-.png",
+      "diffs": {
+        "Easy":   { "level": 4,  "chart": "Dimension-Böse-_e.json" },
+        "Hard":   { "level": 8,  "chart": "Dimension-Böse-_h.json" },
+        "Master": { "level": 13, "chart": "Dimension-Böse-_m.json", "unlock": { "cost": 300 } }
+      }
+    },
+    {
       "id": "song0501",
       "title": "呼春 -春ヲ呼ブ白鶯ノ伝説-",
       "artist": "⎳-メン",
