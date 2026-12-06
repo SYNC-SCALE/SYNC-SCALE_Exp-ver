@@ -282,7 +282,7 @@
       "jacket": "Ever Predation.png",
       "diffs": {
         "Easy":   { "level": 3, "chart": "Ever Predation_e.json" },
-        "Hard":   { "level": 6, "chart": "Ever Predation_h.json" },
+        "Hard":   { "level": 7, "chart": "Ever Predation_h.json" },
         "Master": { "level": 11, "chart": "Ever Predation_m.json", "unlock": { "cost": 300 } }
       }
     },
