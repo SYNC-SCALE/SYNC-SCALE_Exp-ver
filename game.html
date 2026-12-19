@@ -538,9 +538,10 @@
 <script>
 "use strict";
 /* ===== 保存キーの名前空間 ===== */
-// 先行版(Exp-ver)のURLで開かれた場合は、本体とセーブデータ(localStorage/IndexedDB)を分ける。
-// URLで判定するので、exp→mainへマージしてもコードを書き換える必要はない。本体では従来と同じキー名のまま。
-const STORE_NS=/\/SYNC-SCALE_Exp-ver\//i.test(location.pathname)?'exp.':'';
+// 現在は本体と先行版(Exp-ver)でセーブデータを共有する設定（STORE_NS を空にしている）。
+// 分けたい場合は下の行を次に置き換える（URLで判定するので exp→main のマージでも書き換え不要）:
+//   const STORE_NS=/\/SYNC-SCALE_Exp-ver\//i.test(location.pathname)?'exp.':'';
+const STORE_NS='';
 function SK(k){ return STORE_NS+k; }
 
 /* ===== デバッグモード ===== */
