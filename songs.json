@@ -259,6 +259,20 @@
       }
     },
     {
+      "id": "song2008",
+      "title": "Chronostasis",
+      "artist": "LeaF",
+      "charter": "カルビ",
+      "source": "shop",
+      "audio": "Chronostatos.mp3",
+      "jacket": "Chronostatos.jpg",
+      "diffs": {
+        "Easy":   { "level": 3, "chart": "Chronostatos_e.json" },
+        "Hard":   { "level": 6, "chart": "Chronostatos_h.json" },
+        "Master": { "level": 12, "chart": "Chronostatos_m.json", "unlock": { "cost": 300 } }
+      }
+    },
+    {
       "id": "song3001",
       "title": "The Millky Way NibiryuRemix",
       "artist": "Nibiryu(原曲：魔王魂)",
